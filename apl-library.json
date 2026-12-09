@@ -1,20 +1,20 @@
 {
-  "name": "gviz_api",
-  "package": "gviz-api",
-  "version": "1.0.0",
-  "title": "مكتبة gviz_api — مكتبة gviz_api للغة APL للغة APL",
-  "description": "مكتبة gviz_api للغة APL. كلمات عربية للغة APL تلف حزمة gviz_api.",
-  "entry": "gviz_api_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gviz-api"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gviz_api"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gviz_api"
+ "name": "gviz_api",
+ "package": "gviz-api",
+ "version": "1.0.0",
+ "title": "مكتبة gviz_api للغة APL",
+ "description": "مكتبة gviz_api للغة APL. كلمات عربية للغة APL تلف حزمة gviz_api.",
+ "entry": "gviz_api_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gviz-api"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gviz_api"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gviz_api"
 }
